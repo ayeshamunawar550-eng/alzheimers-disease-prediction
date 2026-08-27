@@ -1,0 +1,19 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Kaggle cache (kagglehub downloads here if the API path is used)
+.cache/kagglehub/
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
